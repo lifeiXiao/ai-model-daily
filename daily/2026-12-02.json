@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-01T16:09:00Z",
+  "bootstrap": false,
+  "new_ids": [
+    "model-1453fc1fafa743804143",
+    "model-2154811ded865eb242c3",
+    "model-324506dc3386c810f663",
+    "model-511d407bda709c5e8015",
+    "model-9034a4927f19e89ad18b",
+    "model-93f34a50c64c349f8107",
+    "model-b36a4074544a834c3a8e",
+    "model-bf55a37c0405d5f0567d",
+    "model-c611513ef939672fa710",
+    "model-f1b3f7e3e48793b5c874",
+    "model-f4f012cb7f7d5c64ec99"
+  ],
+  "imported_ids": [],
+  "total": 507,
+  "healthy_sources": 19,
+  "source_count": 19
+}
