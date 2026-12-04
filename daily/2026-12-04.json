@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T01:08:06Z",
+  "bootstrap": false,
+  "new_ids": [
+    "model-5cc85758888e982cf811",
+    "model-788b5d8fc25769f9438a",
+    "model-b8012acd6bc0fd840e5d",
+    "model-e7b973c3283e268ca6ef",
+    "model-f1c50c7db77a3b546149"
+  ],
+  "imported_ids": [],
+  "total": 518,
+  "healthy_sources": 19,
+  "source_count": 19
+}
