@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T07:50:59Z",
+  "bootstrap": false,
+  "new_ids": [
+    "model-093e41f2858ec855a260",
+    "model-11c0a69440e88b2339bd",
+    "model-30c2c0a4b82e68cb3378",
+    "model-4f77ca68416b2888af7a",
+    "model-6b830fc3b4f05c898f63",
+    "model-8f487bacfe9d289d7f32",
+    "model-93d5c888b6b9375d254b",
+    "model-eca2cc33d37b3158ac46",
+    "model-eecc4c177b413fdb6d53",
+    "model-feb86dd3e337d7a9e416",
+    "news-d5586bff1aad9fb6a4c5"
+  ],
+  "imported_ids": [],
+  "total": 528,
+  "healthy_sources": 19,
+  "source_count": 19
+}
