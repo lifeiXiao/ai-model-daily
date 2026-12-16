@@ -1,13 +1,16 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-15T19:34:17Z",
+  "updated_at": "2026-12-16T11:45:21Z",
   "bootstrap": false,
   "new_ids": [
     "model-37d9571ca36c8b5e0323",
+    "model-6c4eb25bc05ab46dee2a",
     "model-8e84e4f2f629eb9ffc6c",
     "model-d9b5e7109380c828813b",
     "model-e55e215a540c81827457",
     "model-ffc478ce8175b20b34a4",
+    "news-18c4d44b746c5f8c7875",
+    "news-33f75fa8623c51b024d4",
     "news-5410625b4f9dcddccce5",
     "news-8613b98d30c20058ed6a",
     "news-be7dd943d58146611d41",
@@ -15,7 +18,7 @@
     "news-cf43bdf1328935a67eb6"
   ],
   "imported_ids": [],
-  "total": 543,
+  "total": 542,
   "healthy_sources": 19,
   "source_count": 19
 }
