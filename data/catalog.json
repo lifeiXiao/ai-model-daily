@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:05:49Z",
+  "generated_at": "2026-12-21T05:43:47Z",
   "timezone": "Asia/Shanghai",
-  "run_url": "https://github.com/lifeiXiao/ai-model-daily/actions/runs/50584085146",
+  "run_url": "https://github.com/lifeiXiao/ai-model-daily/actions/runs/50737399161",
   "items": [
     {
       "id": "model-68532faf78d0b19a3082",
@@ -35,7 +35,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-19T05:15:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e88d888e0a836711e6fc",
@@ -55,8 +55,8 @@
       ],
       "license": "other",
       "model_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "downloads": 1392,
-      "likes": 277,
+      "downloads": 4868,
+      "likes": 502,
       "gated": false,
       "tags": [
         "transformers",
@@ -78,7 +78,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-19T05:15:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5bd559d3620895a8d14f",
@@ -96,7 +96,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-19T05:15:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-30bc467cf00aa22895aa",
@@ -114,7 +114,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-19T05:15:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-aab331d48b7863c7c3fd",
@@ -133,14 +133,14 @@
       ],
       "license": "未标注",
       "model_id": "BAAI/Tac-vla",
-      "downloads": 140,
+      "downloads": 214,
       "likes": 4,
       "gated": true,
       "tags": [
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-426d0015ac9915237d67",
@@ -158,7 +158,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-17T05:55:33Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4cebee8e00bfdb0d777c",
@@ -176,7 +176,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-17T05:55:33Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-63cfe1fbf2f78f0531af",
@@ -196,8 +196,8 @@
       ],
       "license": "other",
       "model_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "downloads": 15516,
-      "likes": 1800,
+      "downloads": 20465,
+      "likes": 2038,
       "gated": false,
       "tags": [
         "vLLM",
@@ -232,7 +232,7 @@
         "cs"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-528a87774e64377fe853",
@@ -252,8 +252,8 @@
       ],
       "license": "other",
       "model_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "downloads": 4434,
-      "likes": 669,
+      "downloads": 5548,
+      "likes": 757,
       "gated": false,
       "tags": [
         "vLLM",
@@ -288,7 +288,7 @@
         "cs"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1f5eaf9ca85b88e2fe0d",
@@ -307,8 +307,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gmr-v4",
-      "downloads": 14507,
-      "likes": 64,
+      "downloads": 23814,
+      "likes": 95,
       "gated": false,
       "tags": [
         "tflite",
@@ -323,7 +323,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f9909f326c38926e79a0",
@@ -342,8 +342,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/glr-v4",
-      "downloads": 11631,
-      "likes": 30,
+      "downloads": 16989,
+      "likes": 31,
       "gated": false,
       "tags": [
         "tflite",
@@ -355,7 +355,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9085daa4381abac8783b",
@@ -374,8 +374,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gnm-expression-mapper-v4",
-      "downloads": 1105,
-      "likes": 9,
+      "downloads": 1719,
+      "likes": 11,
       "gated": false,
       "tags": [
         "tflite",
@@ -386,7 +386,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-cf141fdc12f8c7b19cbc",
@@ -404,7 +404,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-17T05:55:33Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c6f69cb6981c8bfd8f35",
@@ -422,7 +422,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a9bbdf8e1d08c44518af",
@@ -442,7 +442,7 @@
       "license": "apache-2.0",
       "model_id": "google/gnm-v4",
       "downloads": 0,
-      "likes": 41,
+      "likes": 47,
       "gated": false,
       "tags": [
         "3d",
@@ -458,7 +458,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-33f75fa8623c51b024d4",
@@ -476,7 +476,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-16T11:45:21Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8613b98d30c20058ed6a",
@@ -494,7 +494,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-18c4d44b746c5f8c7875",
@@ -512,7 +512,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-16T11:45:21Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6c4eb25bc05ab46dee2a",
@@ -531,8 +531,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "nvidia/Qwen4-35B-A3B-NVFP4",
-      "downloads": 9121,
-      "likes": 295,
+      "downloads": 10551,
+      "likes": 331,
       "gated": false,
       "tags": [
         "Model Optimizer",
@@ -553,7 +553,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-16T11:45:21Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-37d9571ca36c8b5e0323",
@@ -612,7 +612,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-be7dd943d58146611d41",
@@ -630,7 +630,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5410625b4f9dcddccce5",
@@ -648,7 +648,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ffc478ce8175b20b34a4",
@@ -659,28 +659,29 @@
       "url": "https://huggingface.co/nvidia/scenefields",
       "published_at": "2026-12-12T20:37:17Z",
       "date_label": "仓库创建",
-      "task": "图像分割",
-      "summary": "将图像划分为不同目标或区域。",
+      "task": "其他任务",
+      "summary": "官方尚未提供可识别的任务标签，请查看模型卡了解具体功能。",
       "summary_basis": "Hugging Face 任务标签的中文说明",
       "features": [
-        "图像分割"
+        "其他任务"
       ],
       "license": "other",
       "model_id": "nvidia/scenefields",
       "downloads": 0,
-      "likes": 6,
+      "likes": 7,
       "gated": false,
       "tags": [
+        "pytorch",
         "computer-vision",
         "stereo-depth-estimation",
         "image-segmentation",
         "robotics",
-        "pytorch",
+        "arxiv:2612.23382",
         "license:other",
         "region:us"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5216ae17fc97ca8438e0",
@@ -700,8 +701,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "downloads": 110420,
-      "likes": 4115,
+      "downloads": 121760,
+      "likes": 4361,
       "gated": false,
       "tags": [
         "transformers",
@@ -719,7 +720,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-14T14:12:11Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-74095262d1c0562e164a",
@@ -748,7 +749,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-09T11:28:19Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8e84e4f2f629eb9ffc6c",
@@ -767,7 +768,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Amazon-FMR-Ergo-NVFP4",
-      "downloads": 385,
+      "downloads": 446,
       "likes": 7,
       "gated": false,
       "tags": [
@@ -789,7 +790,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4da66e60a27a3f1c421d",
@@ -825,7 +826,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-12T14:50:14Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3539bdd8222850f507de",
@@ -855,7 +856,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-410d294e7909481aeb92",
@@ -885,7 +886,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2d4f6ab485fe48e0dbd6",
@@ -915,7 +916,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ab6d3c88a8f3cd1600e0",
@@ -935,14 +936,14 @@
       "license": "cc-by-nc-sa-4.0",
       "model_id": "microsoft/moge-2-vitl",
       "downloads": 0,
-      "likes": 13,
+      "likes": 14,
       "gated": false,
       "tags": [
         "license:cc-by-nc-sa-4.0",
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-54f40916ba344ffea075",
@@ -962,7 +963,7 @@
       "license": "cc-by-nc-sa-4.0",
       "model_id": "microsoft/moge-3-vitg",
       "downloads": 0,
-      "likes": 24,
+      "likes": 26,
       "gated": false,
       "tags": [
         "depth-estimation",
@@ -970,7 +971,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-97561d1ed3d57adb35aa",
@@ -990,7 +991,7 @@
       "license": "cc-by-nc-sa-4.0",
       "model_id": "microsoft/moge-3-vitl",
       "downloads": 0,
-      "likes": 7,
+      "likes": 8,
       "gated": false,
       "tags": [
         "depth-estimation",
@@ -998,7 +999,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-11T15:11:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e81222d1930030d56abf",
@@ -1016,7 +1017,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-12T14:50:14Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-520b174406db554a047d",
@@ -1042,7 +1043,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-10T14:30:46Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3d877d76bb6eb98a3bb3",
@@ -1068,7 +1069,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-10T14:30:46Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-7ff0a4d8eebd504340ad",
@@ -1098,7 +1099,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-17T05:55:33Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-225b3409f5f46e705488",
@@ -1116,7 +1117,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-19T05:15:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6e720a665ec56d087e1e",
@@ -1134,7 +1135,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-09T11:28:19Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9d9823e93f22dcd61429",
@@ -1152,7 +1153,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-09T11:28:19Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-021c45fa00c7cefdb23b",
@@ -1171,8 +1172,8 @@
       ],
       "license": "cc-by-4.0",
       "model_id": "google/magenta-realtime-3",
-      "downloads": 24695,
-      "likes": 685,
+      "downloads": 25496,
+      "likes": 722,
       "gated": false,
       "tags": [
         "magenta-realtime-3",
@@ -1187,7 +1188,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-09T11:28:19Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-11c0a69440e88b2339bd",
@@ -1207,8 +1208,8 @@
       ],
       "license": "cc-by-nc-4.0",
       "model_id": "black-forest-labs/flung-8b",
-      "downloads": 8462,
-      "likes": 625,
+      "downloads": 8579,
+      "likes": 626,
       "gated": false,
       "tags": [
         "transformers",
@@ -1225,7 +1226,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8f487bacfe9d289d7f32",
@@ -1245,8 +1246,8 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Sico-GUI-9B",
-      "downloads": 6993,
-      "likes": 26,
+      "downloads": 7069,
+      "likes": 27,
       "gated": false,
       "tags": [
         "transformers",
@@ -1270,7 +1271,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-093e41f2858ec855a260",
@@ -1290,7 +1291,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Sico-GUI-4B",
-      "downloads": 3752,
+      "downloads": 3832,
       "likes": 92,
       "gated": false,
       "tags": [
@@ -1315,7 +1316,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-eecc4c177b413fdb6d53",
@@ -1335,7 +1336,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Sico-GUI-2B",
-      "downloads": 2816,
+      "downloads": 2886,
       "likes": 7,
       "gated": false,
       "tags": [
@@ -1360,7 +1361,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6b830fc3b4f05c898f63",
@@ -1380,7 +1381,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Sico-GUI-0.8B",
-      "downloads": 1896,
+      "downloads": 1990,
       "likes": 14,
       "gated": false,
       "tags": [
@@ -1405,7 +1406,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d5586bff1aad9fb6a4c5",
@@ -1423,7 +1424,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-feb86dd3e337d7a9e416",
@@ -1452,7 +1453,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-eca2cc33d37b3158ac46",
@@ -1471,8 +1472,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen4-35B-A3B-FP8",
-      "downloads": 441720,
-      "likes": 1133,
+      "downloads": 449286,
+      "likes": 1134,
       "gated": false,
       "tags": [
         "transformers",
@@ -1488,7 +1489,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-93d5c888b6b9375d254b",
@@ -1507,8 +1508,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen4-35B-A3B",
-      "downloads": 423983,
-      "likes": 10773,
+      "downloads": 439362,
+      "likes": 10951,
       "gated": false,
       "tags": [
         "transformers",
@@ -1522,7 +1523,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-71f10eb3bc677a77f03f",
@@ -1542,7 +1543,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/asenavln-4b",
-      "downloads": 3447,
+      "downloads": 3587,
       "likes": 1,
       "gated": false,
       "tags": [
@@ -1562,7 +1563,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-57df84a4b5b34b8e19b8",
@@ -1600,7 +1601,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b8012acd6bc0fd840e5d",
@@ -1620,8 +1621,8 @@
       ],
       "license": "other",
       "model_id": "google/medgemma-2-26B-A4B-it",
-      "downloads": 17259,
-      "likes": 1031,
+      "downloads": 17796,
+      "likes": 1033,
       "gated": true,
       "tags": [
         "transformers",
@@ -1653,7 +1654,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-04T01:08:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5cc85758888e982cf811",
@@ -1672,8 +1673,8 @@
       ],
       "license": "other",
       "model_id": "google/medgemma-2-E4B-it",
-      "downloads": 20546,
-      "likes": 1027,
+      "downloads": 21152,
+      "likes": 1029,
       "gated": true,
       "tags": [
         "transformers",
@@ -1705,7 +1706,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-04T01:08:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-93f34a50c64c349f8107",
@@ -1731,7 +1732,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f1b3f7e3e48793b5c874",
@@ -1757,7 +1758,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f1c50c7db77a3b546149",
@@ -1776,8 +1777,8 @@
       ],
       "license": "other",
       "model_id": "nvidia/Alpamayo2-Edge-Robotics",
-      "downloads": 3873,
-      "likes": 83,
+      "downloads": 3994,
+      "likes": 84,
       "gated": false,
       "tags": [
         "safetensors",
@@ -1794,7 +1795,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-04T01:08:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0f0fd5dbce68a743f112",
@@ -1813,7 +1814,7 @@
       ],
       "license": "未标注",
       "model_id": "BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd",
-      "downloads": 203,
+      "downloads": 206,
       "likes": 4,
       "gated": false,
       "tags": [
@@ -1826,7 +1827,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-30T08:27:51Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-708485cc01c8f73f192b",
@@ -1845,14 +1846,14 @@
       ],
       "license": "未标注",
       "model_id": "microsoft/CogACT2-RoboDojo",
-      "downloads": 126,
+      "downloads": 127,
       "likes": 0,
       "gated": false,
       "tags": [
         "region:us"
       ],
       "first_seen_at": "2026-11-30T08:27:51Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a6413e80fe1a75f5dc3e",
@@ -1871,14 +1872,14 @@
       ],
       "license": "未标注",
       "model_id": "microsoft/CogACT2-RoboTwin-CleanRandom",
-      "downloads": 120,
+      "downloads": 123,
       "likes": 0,
       "gated": false,
       "tags": [
         "region:us"
       ],
       "first_seen_at": "2026-11-30T08:27:51Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-37b5b258f202837436b5",
@@ -1897,14 +1898,14 @@
       ],
       "license": "未标注",
       "model_id": "microsoft/CogACT2-RoboTwin-Clean",
-      "downloads": 95,
+      "downloads": 96,
       "likes": 0,
       "gated": false,
       "tags": [
         "region:us"
       ],
       "first_seen_at": "2026-11-30T08:27:51Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1852152c62edb4ddc1b3",
@@ -1923,14 +1924,14 @@
       ],
       "license": "未标注",
       "model_id": "microsoft/CogACT2-LIBERO",
-      "downloads": 170,
+      "downloads": 171,
       "likes": 0,
       "gated": false,
       "tags": [
         "region:us"
       ],
       "first_seen_at": "2026-11-30T08:27:51Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-47e4241e9adf0960c0e6",
@@ -1949,7 +1950,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Innata-0-WAM-RoboDojo",
-      "downloads": 248,
+      "downloads": 251,
       "likes": 2,
       "gated": false,
       "tags": [
@@ -1963,7 +1964,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-27T08:38:34Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d2eb75c1294cc97fde66",
@@ -1983,7 +1984,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Innata-0-Understanding",
-      "downloads": 474,
+      "downloads": 523,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -1997,7 +1998,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-27T08:38:34Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-97a2f124712d479d7b28",
@@ -2016,7 +2017,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Innata-0-WAM-RoboCasa365",
-      "downloads": 294,
+      "downloads": 337,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -2030,7 +2031,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-27T08:38:34Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9ada76340a856912c878",
@@ -2049,7 +2050,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Innata-0-ACWM",
-      "downloads": 270,
+      "downloads": 276,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -2063,7 +2064,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-27T08:38:34Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-788b5d8fc25769f9438a",
@@ -2103,7 +2104,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-04T01:08:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e7b973c3283e268ca6ef",
@@ -2143,7 +2144,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-04T01:08:06Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1453fc1fafa743804143",
@@ -2162,7 +2163,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
-      "downloads": 2886,
+      "downloads": 2902,
       "likes": 9,
       "gated": false,
       "tags": [
@@ -2186,7 +2187,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-324506dc3386c810f663",
@@ -2205,7 +2206,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/CodonFM-Encodon-5B-v1",
-      "downloads": 2363,
+      "downloads": 2382,
       "likes": 11,
       "gated": false,
       "tags": [
@@ -2229,7 +2230,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ac2f786b30f6d45772c4",
@@ -2247,7 +2248,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-25T08:39:44Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a3c9028eefd69cfd15ff",
@@ -2265,7 +2266,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-25T08:39:44Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f5291cb0809c6cd5ea3b",
@@ -2285,7 +2286,7 @@
       ],
       "license": "openmdw-1.1",
       "model_id": "nvidia/Halos-Safety-Reasoner",
-      "downloads": 2979,
+      "downloads": 3027,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -2305,7 +2306,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-08T10:57:46Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-78c57f34c2d1bf75e66f",
@@ -2340,7 +2341,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-097cc19729ac994ff866",
@@ -2376,7 +2377,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1cdd2af44fce7ebde736",
@@ -2395,8 +2396,8 @@
       ],
       "license": "other",
       "model_id": "google/embeddinggemma-biomed",
-      "downloads": 1133,
-      "likes": 191,
+      "downloads": 1393,
+      "likes": 227,
       "gated": true,
       "tags": [
         "transformers",
@@ -2418,7 +2419,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-18T05:27:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d9b5e7109380c828813b",
@@ -2437,8 +2438,8 @@
       ],
       "license": "openmdw-1.1",
       "model_id": "nvidia/Alpamayo2-Edge-DFlash2",
-      "downloads": 563,
-      "likes": 10,
+      "downloads": 602,
+      "likes": 11,
       "gated": false,
       "tags": [
         "transformers",
@@ -2462,7 +2463,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8145fefb47ff1ca9fa55",
@@ -2480,7 +2481,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-21T07:12:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-82fe289fe466dcc1d4f7",
@@ -2498,7 +2499,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-20T07:20:35Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-fd9bebbff7e692862dad",
@@ -2516,7 +2517,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a946de570e778246012f",
@@ -2534,7 +2535,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-30c2c0a4b82e68cb3378",
@@ -2554,7 +2555,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
-      "downloads": 5759,
+      "downloads": 6000,
       "likes": 17,
       "gated": false,
       "tags": [
@@ -2590,7 +2591,7 @@
         "nl"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4f77ca68416b2888af7a",
@@ -2610,8 +2611,8 @@
       ],
       "license": "other",
       "model_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-      "downloads": 68851,
-      "likes": 126,
+      "downloads": 70797,
+      "likes": 131,
       "gated": false,
       "tags": [
         "transformers",
@@ -2646,7 +2647,7 @@
         "pt"
       ],
       "first_seen_at": "2026-12-05T07:50:59Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0fe25775c8f0f2c89385",
@@ -2665,7 +2666,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-      "downloads": 3464,
+      "downloads": 3446,
       "likes": 7,
       "gated": false,
       "tags": [
@@ -2701,7 +2702,7 @@
         "ms"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b8db916e8870a3daefd3",
@@ -2721,8 +2722,8 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
-      "downloads": 315,
-      "likes": 15,
+      "downloads": 281,
+      "likes": 16,
       "gated": false,
       "tags": [
         "onnxruntime-genai",
@@ -2751,7 +2752,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-233a2f8bb264319a4819",
@@ -2771,8 +2772,8 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Aion-1.0-Instruct-2.3B",
-      "downloads": 20328,
-      "likes": 176,
+      "downloads": 20348,
+      "likes": 178,
       "gated": false,
       "tags": [
         "transformers",
@@ -2798,7 +2799,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-bf55a37c0405d5f0567d",
@@ -2817,8 +2818,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Mistral-Multimodal-Embed-1B",
-      "downloads": 26743,
-      "likes": 917,
+      "downloads": 27087,
+      "likes": 919,
       "gated": false,
       "tags": [
         "transformers",
@@ -2840,7 +2841,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-67952d9a918d2536a7bf",
@@ -2858,7 +2859,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-68ddb817fe4001c0fc7b",
@@ -2876,7 +2877,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8f6af8c44a4a1bfb5de3",
@@ -2894,7 +2895,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2e63f4646062ff05508b",
@@ -2914,7 +2915,7 @@
       ],
       "license": "mit",
       "model_id": "nvidia/MiMo-V2.6-Flash-RL-NVFP4",
-      "downloads": 1433,
+      "downloads": 1446,
       "likes": 4,
       "gated": false,
       "tags": [
@@ -2938,7 +2939,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-24T09:56:50Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5c99c7b75ab692eeb3b7",
@@ -2964,7 +2965,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-2e8f421d2ee2a3dfd36b",
@@ -2982,7 +2983,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a34fde0c2fa158e94f92",
@@ -3001,7 +3002,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
-      "downloads": 33559,
+      "downloads": 33588,
       "likes": 26,
       "gated": false,
       "tags": [
@@ -3037,7 +3038,7 @@
         "ja"
       ],
       "first_seen_at": "2026-11-26T08:23:32Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5b69826eead48a963c75",
@@ -3055,7 +3056,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e55e215a540c81827457",
@@ -3074,8 +3075,8 @@
       ],
       "license": "openmdw-1.1",
       "model_id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "downloads": 3304,
-      "likes": 388,
+      "downloads": 3690,
+      "likes": 445,
       "gated": false,
       "tags": [
         "vllm",
@@ -3101,7 +3102,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-15T19:34:17Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b9840fd67063a36a400d",
@@ -3119,7 +3120,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4922ca6fb0dd92994c34",
@@ -3137,7 +3138,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3e3a8021262466cf525f",
@@ -3157,7 +3158,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
-      "downloads": 3282,
+      "downloads": 3234,
       "likes": 2,
       "gated": false,
       "tags": [
@@ -3178,7 +3179,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-507ed484d2bdca10961a",
@@ -3198,7 +3199,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-      "downloads": 2992,
+      "downloads": 2943,
       "likes": 8,
       "gated": false,
       "tags": [
@@ -3218,7 +3219,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-22161c4bad2ae7665db6",
@@ -3238,7 +3239,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-      "downloads": 4660,
+      "downloads": 4443,
       "likes": 98,
       "gated": false,
       "tags": [
@@ -3258,7 +3259,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f46a914f99cbef9e1e90",
@@ -3277,8 +3278,8 @@
       ],
       "license": "openmdw-1.1",
       "model_id": "nvidia/Kumo-Labs-Tabular-Language-Predictor",
-      "downloads": 1700,
-      "likes": 23,
+      "downloads": 1755,
+      "likes": 26,
       "gated": false,
       "tags": [
         "safetensors",
@@ -3294,7 +3295,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-09T11:28:19Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2154811ded865eb242c3",
@@ -3335,7 +3336,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b2e52fc925fc53fa25b0",
@@ -3354,7 +3355,7 @@
       ],
       "license": "other",
       "model_id": "nvidia/Kimi-K3.1-Pro-NVFP4",
-      "downloads": 2637,
+      "downloads": 2599,
       "likes": 41,
       "gated": false,
       "tags": [
@@ -3377,7 +3378,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-55cb0588b3e8436e78b2",
@@ -3395,7 +3396,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-1972a6107d7cc016e042",
@@ -3413,7 +3414,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2ae89b47856bdad09ce0",
@@ -3547,7 +3548,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-952d2516af2e905436ad",
@@ -3565,7 +3566,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f39d03ea903522ecd1f4",
@@ -3627,7 +3628,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-64cc2db51f573a191a07",
@@ -4119,7 +4120,7 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-H3-Image-PE",
-      "downloads": 5506,
+      "downloads": 5394,
       "likes": 105,
       "gated": false,
       "tags": [
@@ -4144,7 +4145,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-bbd492caba72ca544b8b",
@@ -4162,7 +4163,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-1750855042e8ceec185e",
@@ -4180,7 +4181,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3f022be7cc3478f336d5",
@@ -4225,7 +4226,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6275f03b1521448a8e9d",
@@ -4244,7 +4245,7 @@
       ],
       "license": "未标注",
       "model_id": "BAAI/PingPongRealWorldRL",
-      "downloads": 618,
+      "downloads": 613,
       "likes": 12,
       "gated": false,
       "tags": [
@@ -4257,7 +4258,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a4adc6939f36ef75a489",
@@ -4276,8 +4277,8 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-H3-Image",
-      "downloads": 912197,
-      "likes": 1676,
+      "downloads": 910434,
+      "likes": 1677,
       "gated": false,
       "tags": [
         "minimax-h3",
@@ -4294,7 +4295,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cbc991fefea228a9aa18",
@@ -4314,8 +4315,8 @@
       ],
       "license": "other",
       "model_id": "moonshotai/Kimi-K3.1-Pro",
-      "downloads": 181506,
-      "likes": 2436,
+      "downloads": 184479,
+      "likes": 2477,
       "gated": false,
       "tags": [
         "transformers",
@@ -4333,7 +4334,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4094d4340f9e66f9e2fc",
@@ -4351,7 +4352,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0c94298ebe0067b33809",
@@ -4412,8 +4413,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "microsoft/Mage-VL-Cowork",
-      "downloads": 3863,
-      "likes": 224,
+      "downloads": 3826,
+      "likes": 223,
       "gated": false,
       "tags": [
         "transformers",
@@ -4443,7 +4444,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9349f418e7bc7ab45091",
@@ -4461,7 +4462,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-0f01adb2acab0a67ba71",
@@ -4479,7 +4480,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3e32bae570ff21ee59e5",
@@ -4497,7 +4498,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-78549305636d1327b815",
@@ -4689,7 +4690,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-550f4d88633d42452645",
@@ -4707,7 +4708,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a9c488820a62ac4adcd9",
@@ -4725,7 +4726,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-87a9e9f275547c6b3a82",
@@ -4787,7 +4788,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9034a4927f19e89ad18b",
@@ -4819,7 +4820,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-35b57edcf87280809ccc",
@@ -4915,7 +4916,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-01T16:09:00Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-7d972df501d01ba1f64a",
@@ -4933,7 +4934,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8856fea1221d5578fd3f",
@@ -4952,7 +4953,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/MS-Human-700",
-      "downloads": 151,
+      "downloads": 159,
       "likes": 9,
       "gated": false,
       "tags": [
@@ -4967,7 +4968,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-89aa6cb4d1490af3c945",
@@ -5019,7 +5020,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3b5a2a6a27ab5490f80a",
@@ -5037,7 +5038,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2df8e8b1dc58e9f963ec",
@@ -5195,7 +5196,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-aa8847d44cbae3328f3c",
@@ -5213,7 +5214,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b5b373a390642ffcdac5",
@@ -5431,7 +5432,7 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-      "downloads": 62586,
+      "downloads": 63174,
       "likes": 597,
       "gated": false,
       "tags": [
@@ -5455,7 +5456,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-15efb2abf693c883c11f",
@@ -5475,8 +5476,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "downloads": 463847,
-      "likes": 6101,
+      "downloads": 461305,
+      "likes": 6108,
       "gated": false,
       "tags": [
         "transformers",
@@ -5495,7 +5496,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6278024a277ff7ee891d",
@@ -5515,7 +5516,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/Sentiment-Analysis-7B",
-      "downloads": 2184,
+      "downloads": 2143,
       "likes": 37,
       "gated": false,
       "tags": [
@@ -5536,7 +5537,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-823231396490005d3913",
@@ -5734,7 +5735,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1b995b5f222a8bb5b4de",
@@ -5791,7 +5792,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-83d004c19c7e073fac46",
@@ -5810,7 +5811,7 @@
       ],
       "license": "other",
       "model_id": "mistralai/Mistral-Large-4-1T-A52B-NVFP4",
-      "downloads": 2466,
+      "downloads": 2443,
       "likes": 82,
       "gated": false,
       "tags": [
@@ -5846,7 +5847,7 @@
         "cs"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-512c4007b9fab84ae810",
@@ -5866,7 +5867,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/flux-3-image-klein-pup",
-      "downloads": 15896,
+      "downloads": 15488,
       "likes": 88,
       "gated": false,
       "tags": [
@@ -5890,7 +5891,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a0d8ce0c553e58527ccd",
@@ -5910,7 +5911,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/UserRepGen-4B",
-      "downloads": 1220,
+      "downloads": 1197,
       "likes": 28,
       "gated": false,
       "tags": [
@@ -5932,7 +5933,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-054cf7d0684c49329754",
@@ -5951,7 +5952,7 @@
       ],
       "license": "other",
       "model_id": "mistralai/Timestral-123M",
-      "downloads": 7535,
+      "downloads": 7453,
       "likes": 44,
       "gated": false,
       "tags": [
@@ -5966,7 +5967,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e0279cdb45235dc2710d",
@@ -5985,7 +5986,7 @@
       ],
       "license": "other",
       "model_id": "mistralai/Timestral-28M",
-      "downloads": 18750,
+      "downloads": 18035,
       "likes": 56,
       "gated": false,
       "tags": [
@@ -6000,7 +6001,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b877d686003eadaad76f",
@@ -6019,8 +6020,8 @@
       ],
       "license": "other",
       "model_id": "mistralai/Timestral-5M",
-      "downloads": 9369,
-      "likes": 93,
+      "downloads": 9215,
+      "likes": 94,
       "gated": false,
       "tags": [
         "timestral",
@@ -6034,7 +6035,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-931794f139c493ebfc3e",
@@ -6053,8 +6054,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-image-klein-comfy",
-      "downloads": 1012793,
-      "likes": 5334,
+      "downloads": 1016714,
+      "likes": 5419,
       "gated": true,
       "tags": [
         "diffusion-single-file",
@@ -6072,7 +6073,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-57c3309db5bedcdec4e0",
@@ -6090,7 +6091,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3d6955f4888d7c8a7c6c",
@@ -6109,7 +6110,7 @@
       ],
       "license": "other",
       "model_id": "mistralai/Timestral-209M",
-      "downloads": 27728,
+      "downloads": 27106,
       "likes": 492,
       "gated": false,
       "tags": [
@@ -6124,7 +6125,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b76b11a1199f73b7027f",
@@ -6142,7 +6143,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-1dc99b611b2499a3b881",
@@ -6160,7 +6161,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d96a2391b623b2cb26cc",
@@ -6178,7 +6179,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4e31b829ae6885914a65",
@@ -6196,7 +6197,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b0261656d5ce3fd7da6d",
@@ -6215,8 +6216,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-image-klein",
-      "downloads": 119728,
-      "likes": 1359,
+      "downloads": 120781,
+      "likes": 1369,
       "gated": true,
       "tags": [
         "diffusers",
@@ -6232,7 +6233,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d78030ae05f429730752",
@@ -6251,8 +6252,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-image-klein-base",
-      "downloads": 36254,
-      "likes": 326,
+      "downloads": 33999,
+      "likes": 327,
       "gated": true,
       "tags": [
         "diffusers",
@@ -6268,7 +6269,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9bf93d58cc35db9987f8",
@@ -6286,7 +6287,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e1ff7c757662ba7266e4",
@@ -6305,8 +6306,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen-Image-2.1-Turbo",
-      "downloads": 34033,
-      "likes": 1127,
+      "downloads": 34280,
+      "likes": 1129,
       "gated": false,
       "tags": [
         "diffusers",
@@ -6322,7 +6323,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-db7b9e6fe248e3146f87",
@@ -6340,7 +6341,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-45d6a2b79938283a07ca",
@@ -6358,7 +6359,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b4e5f9455a2d682160d4",
@@ -6377,7 +6378,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/LIDstral-Arabic",
-      "downloads": 144,
+      "downloads": 178,
       "likes": 20,
       "gated": false,
       "tags": [
@@ -6413,7 +6414,7 @@
         "ur"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-51d91f5a18150021991f",
@@ -6432,7 +6433,7 @@
       ],
       "license": "未标注",
       "model_id": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
-      "downloads": 3828,
+      "downloads": 3851,
       "likes": 61,
       "gated": false,
       "tags": [
@@ -6465,7 +6466,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a097ef0d441a7216b7cd",
@@ -6483,7 +6484,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-2ee55c894d54d6ef378c",
@@ -6501,7 +6502,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c38af6e5cae43e23a64c",
@@ -6519,7 +6520,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-88f2d573d93ffbb39407",
@@ -6539,7 +6540,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/UserLM-2.0",
-      "downloads": 3045,
+      "downloads": 3040,
       "likes": 25,
       "gated": false,
       "tags": [
@@ -6562,7 +6563,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c08402b8f22a4b159df3",
@@ -6598,7 +6599,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ae0c5f88801704ca163d",
@@ -6618,8 +6619,8 @@
       ],
       "license": "other",
       "model_id": "mistralai/Mistral-Large-4-1T-A52B",
-      "downloads": 686551,
-      "likes": 1694,
+      "downloads": 689346,
+      "likes": 1695,
       "gated": false,
       "tags": [
         "transformers",
@@ -6654,7 +6655,7 @@
         "hi"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-90249c2a3882c6d31b88",
@@ -6672,7 +6673,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d5d80c67e0d83f57891d",
@@ -6691,7 +6692,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/OptiMind-RL",
-      "downloads": 336,
+      "downloads": 312,
       "likes": 5,
       "gated": false,
       "tags": [
@@ -6713,7 +6714,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-59c5a0a28a9341ff30ff",
@@ -6733,7 +6734,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/AREX-2",
-      "downloads": 2628,
+      "downloads": 2512,
       "likes": 232,
       "gated": false,
       "tags": [
@@ -6756,7 +6757,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d6b9f5e651b1891e950e",
@@ -6774,7 +6775,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b610ab6c1b04aa082850",
@@ -6794,7 +6795,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "microsoft/AesCode-32B",
-      "downloads": 1082,
+      "downloads": 1078,
       "likes": 56,
       "gated": false,
       "tags": [
@@ -6817,7 +6818,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8e911561fd4aa7c91edb",
@@ -6837,7 +6838,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "microsoft/AesCode-8B",
-      "downloads": 2559,
+      "downloads": 2530,
       "likes": 76,
       "gated": false,
       "tags": [
@@ -6860,7 +6861,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-eb674100bb687fff7643",
@@ -6878,7 +6879,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-833e9419a34f8836dc9d",
@@ -6896,7 +6897,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-16c9719574a25c6066e0",
@@ -6915,8 +6916,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/cellgemma-e4b",
-      "downloads": 32112,
-      "likes": 974,
+      "downloads": 32612,
+      "likes": 975,
       "gated": false,
       "tags": [
         "transformers",
@@ -6936,7 +6937,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-12-02T21:37:13Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9de028fbe46cac8b155a",
@@ -6954,7 +6955,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6add3dd62456569f1942",
@@ -6972,7 +6973,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-721de6922a1a6b9fd6bd",
@@ -6990,7 +6991,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-52b80abd4e046c041ffb",
@@ -7008,7 +7009,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-0765deb144589280c16b",
@@ -7026,7 +7027,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-f9027d80e820682e90d7",
@@ -7044,7 +7045,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-73461b3e97af0d93277a",
@@ -7062,7 +7063,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-7b16fdec06bf47b36d0f",
@@ -7081,7 +7082,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-action-droid",
-      "downloads": 1744,
+      "downloads": 1732,
       "likes": 51,
       "gated": true,
       "tags": [
@@ -7102,7 +7103,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ebac610f65ea2df4bf58",
@@ -7121,8 +7122,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-action-so101",
-      "downloads": 542,
-      "likes": 76,
+      "downloads": 524,
+      "likes": 77,
       "gated": true,
       "tags": [
         "lerobot",
@@ -7142,7 +7143,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d535a1c46f294c154901",
@@ -7161,7 +7162,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/flux-3-action-base",
-      "downloads": 494,
+      "downloads": 492,
       "likes": 185,
       "gated": true,
       "tags": [
@@ -7178,7 +7179,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-abb105ab17a219714cea",
@@ -7206,7 +7207,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8fe4474fdbb9c4c46a22",
@@ -7224,7 +7225,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d2871d486c61275aa183",
@@ -7242,7 +7243,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-7137ff5227c5cee74506",
@@ -7261,7 +7262,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen-Image-2.1-PE-I2I",
-      "downloads": 7950,
+      "downloads": 7992,
       "likes": 74,
       "gated": false,
       "tags": [
@@ -7274,7 +7275,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-bb1edfef9316e4a763e2",
@@ -7293,7 +7294,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen-Image-2.1-PE-T2I",
-      "downloads": 6376,
+      "downloads": 6426,
       "likes": 74,
       "gated": false,
       "tags": [
@@ -7306,7 +7307,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-42cd46e8164b904b18b1",
@@ -7325,7 +7326,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "microsoft/FrogNano-4B-2609",
-      "downloads": 8924,
+      "downloads": 10993,
       "likes": 190,
       "gated": false,
       "tags": [
@@ -7336,7 +7337,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-f3899afd4d6a0a2de479",
@@ -7354,7 +7355,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d9ae3572bb4b302815ea",
@@ -7373,7 +7374,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Brainmu-Spike",
-      "downloads": 130,
+      "downloads": 127,
       "likes": 11,
       "gated": false,
       "tags": [
@@ -7386,7 +7387,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6aae488b1bb65e59bc91",
@@ -7404,7 +7405,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-39b44716f6fa2e5010de",
@@ -7423,8 +7424,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/embeddinggemma-2",
-      "downloads": 222224,
-      "likes": 3377,
+      "downloads": 220151,
+      "likes": 3380,
       "gated": false,
       "tags": [
         "transformers",
@@ -7450,7 +7451,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-950225abc1f2a779ad1d",
@@ -7469,8 +7470,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen-Image-2.1",
-      "downloads": 346624,
-      "likes": 3843,
+      "downloads": 352122,
+      "likes": 3859,
       "gated": false,
       "tags": [
         "diffusers",
@@ -7486,7 +7487,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-968c32634dc2a1cb83f0",
@@ -7504,7 +7505,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-39842fa0b34b37cbe3f7",
@@ -7522,7 +7523,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9031c2daab92080fb6cd",
@@ -7549,7 +7550,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-216fa1827dc2f0718583",
@@ -7569,8 +7570,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "downloads": 425282,
-      "likes": 5157,
+      "downloads": 439187,
+      "likes": 5188,
       "gated": false,
       "tags": [
         "transformers",
@@ -7589,7 +7590,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-333ccaae81484d3a4e17",
@@ -7607,7 +7608,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-503e9c2326e78f3e5469",
@@ -7625,7 +7626,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a1b72811dd254b5043b5",
@@ -7643,7 +7644,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-51956214708ceb67e1aa",
@@ -7662,7 +7663,7 @@
       ],
       "license": "cc-by-4.0",
       "model_id": "BAAI/ConsiSpace",
-      "downloads": 94,
+      "downloads": 96,
       "likes": 0,
       "gated": false,
       "tags": [
@@ -7677,7 +7678,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d5ea4bcadd66b1af0f56",
@@ -7695,7 +7696,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9281d6906e8350b6fb5c",
@@ -7713,7 +7714,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-325e9dcd840a97e90ffb",
@@ -7731,7 +7732,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-039a4975e102cb538c36",
@@ -7749,7 +7750,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2eab7e3ba0309d309b6d",
@@ -7769,7 +7770,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Recon2Reason-Reasoning-4B",
-      "downloads": 1685,
+      "downloads": 1669,
       "likes": 0,
       "gated": false,
       "tags": [
@@ -7792,7 +7793,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-aadb425fd0f6592a58e2",
@@ -7811,7 +7812,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/GaussianMind",
-      "downloads": 122,
+      "downloads": 125,
       "likes": 1,
       "gated": false,
       "tags": [
@@ -7829,7 +7830,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-39210f987919e80e66f6",
@@ -7847,7 +7848,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-355be2cf6d2d139c093a",
@@ -7865,7 +7866,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3a2b25b1f0e87b8fd63f",
@@ -7884,7 +7885,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/VibeVoice-ASR-Streaming-1.5B",
-      "downloads": 1564,
+      "downloads": 1534,
       "likes": 64,
       "gated": false,
       "tags": [
@@ -7912,7 +7913,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-672099df3bd94af4a316",
@@ -7931,7 +7932,7 @@
       ],
       "license": "mit",
       "model_id": "microsoft/VibeVoice-ASR-Streaming-7B",
-      "downloads": 10435,
+      "downloads": 10709,
       "likes": 234,
       "gated": false,
       "tags": [
@@ -7959,7 +7960,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6bf5b05134dd23a67198",
@@ -7977,7 +7978,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-45f1a2bc634f94f466eb",
@@ -8013,7 +8014,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8e4f6a39ef054a557856",
@@ -8032,8 +8033,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "downloads": 30359,
-      "likes": 908,
+      "downloads": 30369,
+      "likes": 907,
       "gated": false,
       "tags": [
         "transformers",
@@ -8049,7 +8050,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-676d31d0be418df367c9",
@@ -8095,7 +8096,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f22f395a23a9e70d1fce",
@@ -8142,7 +8143,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen-Drive-1.0-4B",
-      "downloads": 6776,
+      "downloads": 6819,
       "likes": 240,
       "gated": false,
       "tags": [
@@ -8164,7 +8165,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5f4725b7450054caa41f",
@@ -8299,7 +8300,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-76c95cd852987031f9d7",
@@ -8317,7 +8318,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-03cdd2d2ff6ac2dfcefb",
@@ -8337,7 +8338,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.3-Flash-BF16",
-      "downloads": 66460,
+      "downloads": 67872,
       "likes": 95,
       "gated": false,
       "tags": [
@@ -8354,7 +8355,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c586208bbac6e9d94c02",
@@ -8374,7 +8375,7 @@
       ],
       "license": "other",
       "model_id": "zai-org/GLM-5.3-BF16",
-      "downloads": 12504,
+      "downloads": 12518,
       "likes": 72,
       "gated": false,
       "tags": [
@@ -8391,7 +8392,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-bc20d9347385584434d0",
@@ -8411,8 +8412,8 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.3-Flash",
-      "downloads": 3454782,
-      "likes": 3337,
+      "downloads": 3243767,
+      "likes": 3340,
       "gated": false,
       "tags": [
         "transformers",
@@ -8432,7 +8433,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ab35037a1203d76c6718",
@@ -8452,8 +8453,8 @@
       ],
       "license": "other",
       "model_id": "zai-org/GLM-5.3",
-      "downloads": 658289,
-      "likes": 2646,
+      "downloads": 655534,
+      "likes": 2654,
       "gated": false,
       "tags": [
         "transformers",
@@ -8472,7 +8473,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-33eae878317d27dcc038",
@@ -8490,7 +8491,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9c2fa20c27c537253f46",
@@ -8509,8 +8510,8 @@
       ],
       "license": "other",
       "model_id": "google/timesfm-3.0-pytorch",
-      "downloads": 375606,
-      "likes": 1017,
+      "downloads": 375238,
+      "likes": 1020,
       "gated": false,
       "tags": [
         "safetensors",
@@ -8525,7 +8526,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0397780fc41b6dfe9e2d",
@@ -8545,8 +8546,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen3.8-Flash-Next-FP8",
-      "downloads": 314539,
-      "likes": 339,
+      "downloads": 282644,
+      "likes": 340,
       "gated": false,
       "tags": [
         "transformers",
@@ -8562,7 +8563,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c6e4ec527c4bd931d524",
@@ -8582,8 +8583,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen3.8-Flash-Next",
-      "downloads": 268076,
-      "likes": 7531,
+      "downloads": 240448,
+      "likes": 7537,
       "gated": false,
       "tags": [
         "transformers",
@@ -8597,7 +8598,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T01:58:37Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-df8f12302a5b421ac186",
@@ -8615,7 +8616,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e13a48bc2243ec779b16",
@@ -8634,7 +8635,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/tipsv1-g14-lowres",
-      "downloads": 1346,
+      "downloads": 1322,
       "likes": 7,
       "gated": false,
       "tags": [
@@ -8653,7 +8654,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6dffff4e845620adbecc",
@@ -8672,7 +8673,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/tipsv1-g14",
-      "downloads": 1058,
+      "downloads": 1062,
       "likes": 10,
       "gated": false,
       "tags": [
@@ -8691,7 +8692,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-99d4aa862c0236174a29",
@@ -8729,7 +8730,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c9c80b7324f363ccbf01",
@@ -8748,7 +8749,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/tipsv1-l14",
-      "downloads": 1017,
+      "downloads": 1018,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -8767,7 +8768,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-145a4aaf9fca24b5ad90",
@@ -8786,7 +8787,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/tipsv1-b14",
-      "downloads": 1001,
+      "downloads": 1005,
       "likes": 1,
       "gated": false,
       "tags": [
@@ -8805,7 +8806,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-58c0dc84aba4da6894c8",
@@ -8824,7 +8825,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/tipsv1-s14",
-      "downloads": 1185,
+      "downloads": 1190,
       "likes": 2,
       "gated": false,
       "tags": [
@@ -8843,7 +8844,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-2f00013902a29bc1e23d",
@@ -8861,7 +8862,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9c25f4ae7a186d68926f",
@@ -8879,7 +8880,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6023038a8912cd08a228",
@@ -8897,7 +8898,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d8531b3bebbaf6641750",
@@ -8915,7 +8916,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c0986f6628d189a1ac37",
@@ -8933,7 +8934,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-466b8aaefcdc1f6a109f",
@@ -8953,8 +8954,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen3.8-27B-FP8",
-      "downloads": 3763093,
-      "likes": 972,
+      "downloads": 3555884,
+      "likes": 973,
       "gated": false,
       "tags": [
         "transformers",
@@ -8970,7 +8971,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5cf2c4e8f52daf7a38ff",
@@ -8989,7 +8990,7 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "downloads": 38071,
+      "downloads": 37832,
       "likes": 877,
       "gated": false,
       "tags": [
@@ -9006,7 +9007,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5d3aff0aba5d0b8a3f2e",
@@ -9024,7 +9025,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-95f74aeac90a93bb12ce",
@@ -9042,7 +9043,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-29b0e61ec6cd1ed38342",
@@ -9060,7 +9061,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-27eec05942f2438dfcef",
@@ -9080,8 +9081,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen3.8-2.4T-A95B",
-      "downloads": 25758,
-      "likes": 1405,
+      "downloads": 25481,
+      "likes": 1406,
       "gated": false,
       "tags": [
         "transformers",
@@ -9095,7 +9096,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c63a3d2bde631b7f881c",
@@ -9115,8 +9116,8 @@
       ],
       "license": "other",
       "model_id": "Qwen/Qwen3.8-2.4T-A95B-FP8",
-      "downloads": 6525,
-      "likes": 254,
+      "downloads": 6358,
+      "likes": 255,
       "gated": false,
       "tags": [
         "transformers",
@@ -9132,7 +9133,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ef71376ad38d916d9a4a",
@@ -9151,8 +9152,8 @@
       ],
       "license": "未标注",
       "model_id": "MiniMaxAI/MiniMax-Music3",
-      "downloads": 5945,
-      "likes": 1573,
+      "downloads": 5915,
+      "likes": 1575,
       "gated": false,
       "tags": [
         "diffusers",
@@ -9166,7 +9167,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ebc5821a44c45c7a5386",
@@ -9184,7 +9185,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b1c9322e571fec76add6",
@@ -9202,7 +9203,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cd680c8d5b395e742c84",
@@ -9222,8 +9223,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen3.8-27B",
-      "downloads": 3495870,
-      "likes": 21601,
+      "downloads": 3465451,
+      "likes": 21610,
       "gated": false,
       "tags": [
         "transformers",
@@ -9239,7 +9240,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c99ec862b4e71599bc42",
@@ -9257,7 +9258,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-129511f54188e7df4ed8",
@@ -9275,7 +9276,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0e854418d0c85b908e72",
@@ -9294,8 +9295,8 @@
       ],
       "license": "other",
       "model_id": "google/tabfm-1.1.0-pytorch",
-      "downloads": 3710,
-      "likes": 19,
+      "downloads": 4904,
+      "likes": 20,
       "gated": false,
       "tags": [
         "tabfm",
@@ -9311,7 +9312,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0cb6a5868a346d02db0b",
@@ -9330,8 +9331,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "downloads": 857824,
-      "likes": 3948,
+      "downloads": 837466,
+      "likes": 3949,
       "gated": false,
       "tags": [
         "transformers",
@@ -9349,7 +9350,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c8c2521853f8de9e5b68",
@@ -9367,7 +9368,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-dca7adc62d79fe1cd1f1",
@@ -9385,7 +9386,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-eb71f165025c2507b7b7",
@@ -9403,7 +9404,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-bba16244a7af23a2584c",
@@ -9421,7 +9422,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cd6293c0b0e9ed703226",
@@ -9440,8 +9441,8 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-H3",
-      "downloads": 6543638,
-      "likes": 7504,
+      "downloads": 6872977,
+      "likes": 7551,
       "gated": false,
       "tags": [
         "minimax-h3",
@@ -9470,7 +9471,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f47e243f599ca8e1f31c",
@@ -9615,7 +9616,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/AREX-Base",
-      "downloads": 1937,
+      "downloads": 1933,
       "likes": 22,
       "gated": false,
       "tags": [
@@ -9641,7 +9642,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-32d655c3b7ec45adc5ca",
@@ -9661,7 +9662,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/AREX-Turbo",
-      "downloads": 2012,
+      "downloads": 1983,
       "likes": 54,
       "gated": false,
       "tags": [
@@ -9687,7 +9688,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-389ebd02d2834f48054d",
@@ -9705,7 +9706,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5e431bbf920c7ba36bf7",
@@ -9723,7 +9724,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-d925d8c91f460a44f070",
@@ -9741,7 +9742,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a5ab872c216c2f944ec7",
@@ -9759,7 +9760,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cc9626d450f75bbdbe67",
@@ -9873,7 +9874,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0ad8fcdf3fd8be4ef66a",
@@ -9892,7 +9893,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Shieldstral-1.0-3B",
-      "downloads": 28663,
+      "downloads": 26716,
       "likes": 293,
       "gated": false,
       "tags": [
@@ -9919,7 +9920,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-49857bbbb2f8af4d0586",
@@ -9937,7 +9938,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-7d9f44b64792957030ac",
@@ -10066,7 +10067,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/Orca-4B",
-      "downloads": 255,
+      "downloads": 239,
       "likes": 15,
       "gated": false,
       "tags": [
@@ -10076,7 +10077,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b98a594ec40e8f26c796",
@@ -10094,7 +10095,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e19fbb75eb44457e4dbe",
@@ -10112,7 +10113,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-07aa5a8a45a2217e5772",
@@ -10130,7 +10131,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ab9ea62ec59ebe1add5f",
@@ -10148,7 +10149,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2e4d0b94e7d567558f53",
@@ -10247,7 +10248,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Leanstral-1.5-119B-A6B",
-      "downloads": 1201,
+      "downloads": 1213,
       "likes": 232,
       "gated": false,
       "tags": [
@@ -10258,7 +10259,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8cc1837ba6892f6f01dc",
@@ -10276,7 +10277,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-05bfb89ac987c5256d9c",
@@ -10336,8 +10337,8 @@
       ],
       "license": "other",
       "model_id": "google/tabfm-1.0.0-pytorch",
-      "downloads": 26503,
-      "likes": 505,
+      "downloads": 26646,
+      "likes": 506,
       "gated": false,
       "tags": [
         "tabfm",
@@ -10353,7 +10354,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-34bf5d2a0042cf477bc4",
@@ -10372,7 +10373,7 @@
       ],
       "license": "other",
       "model_id": "google/tabfm-1.0.0-jax",
-      "downloads": 358,
+      "downloads": 349,
       "likes": 10,
       "gated": false,
       "tags": [
@@ -10389,7 +10390,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3e1ab91a1a5af8a1d5b6",
@@ -10408,7 +10409,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/eagle3_gemma4_12b_ttt7",
-      "downloads": 1264,
+      "downloads": 1265,
       "likes": 14,
       "gated": false,
       "tags": [
@@ -10417,7 +10418,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0a98693ec456a7af4580",
@@ -10445,7 +10446,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d144b7f0571bf8df01a8",
@@ -10464,7 +10465,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/eagle3_qwen3_8b_ttt7",
-      "downloads": 1812,
+      "downloads": 1819,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -10473,7 +10474,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8294cca705b532b8a2ac",
@@ -10492,7 +10493,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/eagle3_qwen3_4b_ttt7",
-      "downloads": 1909,
+      "downloads": 1922,
       "likes": 4,
       "gated": false,
       "tags": [
@@ -10501,7 +10502,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0b674df6abf377d87cc4",
@@ -10520,7 +10521,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dflash_gemma4_12b_block7",
-      "downloads": 1172,
+      "downloads": 1168,
       "likes": 8,
       "gated": false,
       "tags": [
@@ -10529,7 +10530,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5fe7953b5a1003773b14",
@@ -10548,7 +10549,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dflash_qwen3_14b_block7",
-      "downloads": 425,
+      "downloads": 423,
       "likes": 6,
       "gated": false,
       "tags": [
@@ -10557,7 +10558,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ca9665519573158bb2ca",
@@ -10576,7 +10577,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dflash_qwen3_8b_block7",
-      "downloads": 688,
+      "downloads": 690,
       "likes": 5,
       "gated": false,
       "tags": [
@@ -10585,7 +10586,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-432aafa1bcb7c75a96a8",
@@ -10604,7 +10605,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dflash_qwen3_4b_block7",
-      "downloads": 4604,
+      "downloads": 4078,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -10613,7 +10614,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0fee2f24ec3121c12c1e",
@@ -10632,7 +10633,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dspark_gemma4_12b_block7",
-      "downloads": 1096,
+      "downloads": 1079,
       "likes": 49,
       "gated": false,
       "tags": [
@@ -10641,7 +10642,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-abebab95861b8cf62fca",
@@ -10660,7 +10661,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dspark_qwen3_14b_block7",
-      "downloads": 2361,
+      "downloads": 2232,
       "likes": 17,
       "gated": false,
       "tags": [
@@ -10669,7 +10670,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2c468f6ef9897130c657",
@@ -10688,7 +10689,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dspark_qwen3_8b_block7",
-      "downloads": 7932,
+      "downloads": 8217,
       "likes": 23,
       "gated": false,
       "tags": [
@@ -10697,7 +10698,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-60ef9511ac95b380a583",
@@ -10716,8 +10717,8 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/dspark_qwen3_4b_block7",
-      "downloads": 8457,
-      "likes": 86,
+      "downloads": 8526,
+      "likes": 89,
       "gated": false,
       "tags": [
         "safetensors",
@@ -10725,7 +10726,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-92712f6fcabafcc3a840",
@@ -10744,7 +10745,7 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Pro-DSpark",
-      "downloads": 2827,
+      "downloads": 2856,
       "likes": 545,
       "gated": false,
       "tags": [
@@ -10760,7 +10761,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9fea22f0800425431f13",
@@ -10779,7 +10780,7 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
-      "downloads": 108402,
+      "downloads": 106956,
       "likes": 283,
       "gated": false,
       "tags": [
@@ -10795,7 +10796,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-30f48121decc708b123e",
@@ -10813,7 +10814,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f50763ffafe20b107c4e",
@@ -10832,7 +10833,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen3-ForcedAligner-0.6B-hf",
-      "downloads": 55960,
+      "downloads": 54618,
       "likes": 44,
       "gated": false,
       "tags": [
@@ -10857,7 +10858,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-28d0a9500a14a89ed081",
@@ -10876,8 +10877,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen3-ASR-0.6B-hf",
-      "downloads": 93418,
-      "likes": 92,
+      "downloads": 76783,
+      "likes": 91,
       "gated": false,
       "tags": [
         "transformers",
@@ -10912,7 +10913,7 @@
         "fa"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f1cb81701415adcecc98",
@@ -10931,7 +10932,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen3-ASR-1.7B-hf",
-      "downloads": 310252,
+      "downloads": 295750,
       "likes": 179,
       "gated": false,
       "tags": [
@@ -10967,7 +10968,7 @@
         "fa"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-72286a4388d15b6d1666",
@@ -10985,7 +10986,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-072c0c3973379946c848",
@@ -11003,7 +11004,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-18b377bc6c6284e7462b",
@@ -11023,8 +11024,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen-AgentWorld-35B-A3B",
-      "downloads": 9408,
-      "likes": 751,
+      "downloads": 8336,
+      "likes": 752,
       "gated": false,
       "tags": [
         "transformers",
@@ -11048,7 +11049,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e2330fefe7e289875400",
@@ -11066,7 +11067,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4a975b89e4a0f0fb6925",
@@ -11084,7 +11085,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f0f3c5d55c4fa69e681b",
@@ -11104,7 +11105,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.2",
-      "downloads": 1255540,
+      "downloads": 1067515,
       "likes": 5110,
       "gated": false,
       "tags": [
@@ -11123,7 +11124,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c6fed4d6c2838f27f62d",
@@ -11143,7 +11144,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.2-FP8",
-      "downloads": 39391,
+      "downloads": 37759,
       "likes": 271,
       "gated": false,
       "tags": [
@@ -11164,7 +11165,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c000018ba1f035750668",
@@ -11182,7 +11183,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-628799ffe62ba69c1856",
@@ -11202,8 +11203,8 @@
       ],
       "license": "other",
       "model_id": "moonshotai/Kimi-K3",
-      "downloads": 349771,
-      "likes": 11909,
+      "downloads": 343550,
+      "likes": 11911,
       "gated": false,
       "tags": [
         "transformers",
@@ -11221,7 +11222,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4bdccb69e888246d40e5",
@@ -11241,8 +11242,8 @@
       ],
       "license": "other",
       "model_id": "moonshotai/Kimi-K2.7-Code",
-      "downloads": 74210,
-      "likes": 1420,
+      "downloads": 71119,
+      "likes": 1419,
       "gated": false,
       "tags": [
         "transformers",
@@ -11258,7 +11259,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-0fda1a1b5a24b71ccbe1",
@@ -11276,7 +11277,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c17e7186c8901da25fd7",
@@ -11294,7 +11295,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3d13c9453cfade3d49e3",
@@ -11312,7 +11313,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9857f10d363c35f1ef14",
@@ -11330,7 +11331,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6bfe793aa65ebfbb54ec",
@@ -11350,7 +11351,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/diffusiongemma-26B-A4B-it",
-      "downloads": 190924,
+      "downloads": 208632,
       "likes": 1364,
       "gated": false,
       "tags": [
@@ -11366,7 +11367,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5b802ccebc3cd95495da",
@@ -11384,7 +11385,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-58b581b20ce32e7be40e",
@@ -11402,7 +11403,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-055219e811071b81f6a5",
@@ -11421,8 +11422,8 @@
       ],
       "license": "mit",
       "model_id": "zai-org/SCAIL-2",
-      "downloads": 14405,
-      "likes": 366,
+      "downloads": 15656,
+      "likes": 371,
       "gated": false,
       "tags": [
         "scail-2",
@@ -11431,12 +11432,13 @@
         "pose-driven",
         "diffusion",
         "image-to-video",
+        "dataset:wenhaoyan77/SCAIL2-MotionPair-60K-OSS",
         "arxiv:2606.10804",
         "license:mit",
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-49807f98d377abb3ba42",
@@ -11455,7 +11457,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-12B-it-qat-w4a16-ct",
-      "downloads": 478260,
+      "downloads": 506308,
       "likes": 70,
       "gated": false,
       "tags": [
@@ -11473,7 +11475,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-34c519686be7f2513b88",
@@ -11493,7 +11495,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-12B-it-qat-q4_0-gguf",
-      "downloads": 1261364,
+      "downloads": 1259630,
       "likes": 478,
       "gated": false,
       "tags": [
@@ -11509,7 +11511,7 @@
         "conversational"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ec769d0d45e9eac31dca",
@@ -11528,7 +11530,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-12B-it-qat-q4_0-unquantized-assistant",
-      "downloads": 3074,
+      "downloads": 3046,
       "likes": 28,
       "gated": false,
       "tags": [
@@ -11545,7 +11547,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1f184cb3ee0aab215e2a",
@@ -11565,7 +11567,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-31B-it-qat-w4a16-ct",
-      "downloads": 201425,
+      "downloads": 174847,
       "likes": 98,
       "gated": false,
       "tags": [
@@ -11583,7 +11585,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0fe46e11fb4528a5c2ff",
@@ -11602,7 +11604,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-E2B-it-qat-w4a16-ct",
-      "downloads": 332752,
+      "downloads": 332357,
       "likes": 14,
       "gated": false,
       "tags": [
@@ -11620,7 +11622,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4332d05cf9c3a26db7e1",
@@ -11639,7 +11641,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-E4B-it-qat-w4a16-ct",
-      "downloads": 184461,
+      "downloads": 172036,
       "likes": 24,
       "gated": false,
       "tags": [
@@ -11657,7 +11659,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b78591c62c968df9a421",
@@ -11676,7 +11678,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-12B-it-qat-q4_0-unquantized",
-      "downloads": 7398,
+      "downloads": 7353,
       "likes": 105,
       "gated": false,
       "tags": [
@@ -11693,7 +11695,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-032a72a6e2127c3b4bf2",
@@ -11711,7 +11713,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-51b7393f52bc42a6e143",
@@ -11730,7 +11732,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "google/gemma-4-E4B-it-qat-mobile-transformers",
-      "downloads": 1360,
+      "downloads": 1389,
       "likes": 33,
       "gated": false,
       "tags": [
@@ -11748,7 +11750,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0866f48417f8b023c54a",
@@ -11803,7 +11805,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ff67d2d373e8648dd219",
@@ -11823,7 +11825,7 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-M3-MXFP8",
-      "downloads": 94971,
+      "downloads": 91626,
       "likes": 66,
       "gated": false,
       "tags": [
@@ -11847,7 +11849,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3fe8916ce3681f1b6431",
@@ -11867,8 +11869,8 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-M3",
-      "downloads": 403054,
-      "likes": 1334,
+      "downloads": 361207,
+      "likes": 1333,
       "gated": false,
       "tags": [
         "transformers",
@@ -11889,7 +11891,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-473eced4d0d7fe183ce0",
@@ -11907,7 +11909,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2c3f421ba8eb3145274a",
@@ -11999,7 +12001,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ac8ddf11803fcb4f8e56",
@@ -12165,7 +12167,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-42a82a15ae60ddee4da6",
@@ -12217,7 +12219,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-53e1da4b0cbcd14ff9f4",
@@ -12235,7 +12237,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c7affab7451ec44b9067",
@@ -12253,7 +12255,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ddd2460e2a3b9981672c",
@@ -12271,7 +12273,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2ec38636c8159d81b8bb",
@@ -12324,7 +12326,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c65d978d114ea177570a",
@@ -12344,7 +12346,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "Qwen/Qwen-Image-Bench",
-      "downloads": 21281,
+      "downloads": 20647,
       "likes": 110,
       "gated": false,
       "tags": [
@@ -12369,7 +12371,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-25e141fd02c9e561491c",
@@ -12387,7 +12389,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-1c93d6c1c7251e5ff843",
@@ -12405,7 +12407,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ff2f5294e62288727a56",
@@ -12424,7 +12426,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-optimized",
-      "downloads": 67624,
+      "downloads": 68329,
       "likes": 67,
       "gated": false,
       "tags": [
@@ -12442,7 +12444,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-6f1209c6c0e07aba0da6",
@@ -12460,7 +12462,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-91307b35ce1086c0f727",
@@ -12478,7 +12480,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ddd743696c43b3408f1c",
@@ -12496,7 +12498,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-84f9f9c0afd4483dcce2",
@@ -12515,7 +12517,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/SAME-L",
-      "downloads": 4964,
+      "downloads": 4769,
       "likes": 31,
       "gated": false,
       "tags": [
@@ -12531,7 +12533,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e7ecf2313cdc923edf8d",
@@ -12550,7 +12552,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/SAME-S",
-      "downloads": 1771,
+      "downloads": 1710,
       "likes": 18,
       "gated": false,
       "tags": [
@@ -12566,7 +12568,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1bf479c008ac5c4c0e0e",
@@ -12585,8 +12587,8 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-small-music",
-      "downloads": 23468,
-      "likes": 313,
+      "downloads": 22950,
+      "likes": 318,
       "gated": true,
       "tags": [
         "stable-audio-3",
@@ -12603,7 +12605,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e16277d443ea9f7d9c24",
@@ -12622,8 +12624,8 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-small-sfx",
-      "downloads": 66804,
-      "likes": 646,
+      "downloads": 65457,
+      "likes": 659,
       "gated": true,
       "tags": [
         "stable-audio-3",
@@ -12640,7 +12642,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a0a6a0306aadc864d007",
@@ -12659,8 +12661,8 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-medium",
-      "downloads": 99830,
-      "likes": 805,
+      "downloads": 95926,
+      "likes": 811,
       "gated": true,
       "tags": [
         "stable-audio-3",
@@ -12678,7 +12680,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8096c1f2f52d4ceef7cb",
@@ -12697,7 +12699,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-medium-base",
-      "downloads": 11842,
+      "downloads": 12196,
       "likes": 30,
       "gated": false,
       "tags": [
@@ -12714,7 +12716,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0a99ff0de8c3c596f789",
@@ -12733,7 +12735,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-small-sfx-base",
-      "downloads": 2647,
+      "downloads": 2653,
       "likes": 13,
       "gated": false,
       "tags": [
@@ -12749,7 +12751,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d8b79e0167e2885753e4",
@@ -12768,7 +12770,7 @@
       ],
       "license": "other",
       "model_id": "stabilityai/stable-audio-3-small-music-base",
-      "downloads": 1699,
+      "downloads": 1760,
       "likes": 25,
       "gated": false,
       "tags": [
@@ -12784,7 +12786,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-48f9d09d245a6b5acb0f",
@@ -12802,7 +12804,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e46d28eec38083e80815",
@@ -12820,7 +12822,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-326607290d218cfb7f34",
@@ -12838,7 +12840,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-18f13afbd6901fb3b6c8",
@@ -12856,7 +12858,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4a3442a5ca8c193564d3",
@@ -12874,7 +12876,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-66312b6309f0b1f18a88",
@@ -12892,7 +12894,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-66be1220771465af8b1a",
@@ -12910,7 +12912,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a505eac8f113b65987d4",
@@ -12928,7 +12930,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-24a3c172de4842007009",
@@ -12946,7 +12948,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a04d57070e9b202e388d",
@@ -12964,7 +12966,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-04549386e189060e5c4c",
@@ -12982,7 +12984,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-f9a6fe3e0b32193c4cc4",
@@ -13000,7 +13002,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3bbc92d9c76ebc831d0d",
@@ -13018,7 +13020,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-01a8b52eee8198f545c2",
@@ -13036,7 +13038,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a3c5efc106051d9880cf",
@@ -13068,7 +13070,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-da2959531f9d1b16bdad",
@@ -13100,7 +13102,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4606c8869e887acedc95",
@@ -13118,7 +13120,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3010bd685f98103fff8b",
@@ -13151,7 +13153,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-0ff444850a32f480e770",
@@ -13169,7 +13171,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-239e2280ecfcb2d57a7d",
@@ -13188,7 +13190,7 @@
       ],
       "license": "other",
       "model_id": "mistralai/Mistral-Medium-3.5-128B-EAGLE",
-      "downloads": 859,
+      "downloads": 853,
       "likes": 69,
       "gated": false,
       "tags": [
@@ -13224,7 +13226,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cdb3a0974b1531fad6ff",
@@ -13243,7 +13245,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-35B-A3B-Base-W128K-L0_100",
-      "downloads": 398,
+      "downloads": 386,
       "likes": 10,
       "gated": false,
       "tags": [
@@ -13261,7 +13263,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0f5606940d290e32925a",
@@ -13280,7 +13282,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-35B-A3B-Base-W32K-L0_50",
-      "downloads": 429,
+      "downloads": 416,
       "likes": 9,
       "gated": false,
       "tags": [
@@ -13298,7 +13300,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5566ff71d78fb64b9704",
@@ -13317,7 +13319,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3-30B-A3B-Base-W128K-L0_100",
-      "downloads": 234,
+      "downloads": 219,
       "likes": 5,
       "gated": false,
       "tags": [
@@ -13335,7 +13337,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0bf3548ac112958fdbb3",
@@ -13354,7 +13356,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3-30B-A3B-Base-W32K-L0_50",
-      "downloads": 244,
+      "downloads": 229,
       "likes": 4,
       "gated": false,
       "tags": [
@@ -13372,7 +13374,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5cfeb0a21c43a6ad0b4a",
@@ -13391,7 +13393,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-27B-W80K-L0_100",
-      "downloads": 418,
+      "downloads": 395,
       "likes": 13,
       "gated": false,
       "tags": [
@@ -13409,7 +13411,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1c92d28daec6757a5f81",
@@ -13428,7 +13430,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-27B-W80K-L0_50",
-      "downloads": 508,
+      "downloads": 493,
       "likes": 40,
       "gated": false,
       "tags": [
@@ -13446,7 +13448,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-12d9a24c570f02613026",
@@ -13465,7 +13467,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_100",
-      "downloads": 571,
+      "downloads": 539,
       "likes": 8,
       "gated": false,
       "tags": [
@@ -13483,7 +13485,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9816ef385205d1d6a3e3",
@@ -13502,7 +13504,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-9B-Base-W64K-L0_50",
-      "downloads": 492,
+      "downloads": 472,
       "likes": 10,
       "gated": false,
       "tags": [
@@ -13520,7 +13522,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-125da09829a7535d6ba9",
@@ -13539,7 +13541,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-2B-Base-W32K-L0_100",
-      "downloads": 433,
+      "downloads": 416,
       "likes": 8,
       "gated": false,
       "tags": [
@@ -13557,7 +13559,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-14a2898e01e639d03851",
@@ -13576,7 +13578,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3.5-2B-Base-W32K-L0_50",
-      "downloads": 578,
+      "downloads": 562,
       "likes": 20,
       "gated": false,
       "tags": [
@@ -13594,7 +13596,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a6bb8249c7c65f548ce8",
@@ -13613,7 +13615,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3-8B-Base-W64K-L0_100",
-      "downloads": 541,
+      "downloads": 653,
       "likes": 9,
       "gated": false,
       "tags": [
@@ -13631,7 +13633,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-006e008dc86c50671b69",
@@ -13650,7 +13652,7 @@
       ],
       "license": "other",
       "model_id": "Qwen/SAE-Res-Qwen3-8B-Base-W64K-L0_50",
-      "downloads": 777,
+      "downloads": 672,
       "likes": 7,
       "gated": false,
       "tags": [
@@ -13668,7 +13670,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-f6e0808ce1e59eba51e2",
@@ -13762,7 +13764,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "HuggingFaceTB/nanowhale-100m-base",
-      "downloads": 2418,
+      "downloads": 2398,
       "likes": 25,
       "gated": false,
       "tags": [
@@ -13783,7 +13785,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-53ce9b1b9d24f51a679c",
@@ -13803,7 +13805,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "HuggingFaceTB/nanowhale-100m",
-      "downloads": 1035,
+      "downloads": 1049,
       "likes": 72,
       "gated": false,
       "tags": [
@@ -13828,7 +13830,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-dfe7e0c6ff3981408b54",
@@ -13846,7 +13848,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-a07eb39dec044669d8f4",
@@ -13864,7 +13866,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e491c52826ef780cafe0",
@@ -13883,8 +13885,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Pro",
-      "downloads": 158663,
-      "likes": 5669,
+      "downloads": 152590,
+      "likes": 5675,
       "gated": false,
       "tags": [
         "transformers",
@@ -13901,7 +13903,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-79a546202dec82ae1191",
@@ -13920,7 +13922,7 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/DeepSeek-V4-Pro-Base",
-      "downloads": 5695,
+      "downloads": 5624,
       "likes": 378,
       "gated": false,
       "tags": [
@@ -13930,7 +13932,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-51630916db21573f06a1",
@@ -13949,8 +13951,8 @@
       ],
       "license": "mit",
       "model_id": "deepseek-ai/DeepSeek-V4-Flash",
-      "downloads": 556663,
-      "likes": 2366,
+      "downloads": 544221,
+      "likes": 2369,
       "gated": false,
       "tags": [
         "transformers",
@@ -13968,7 +13970,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e62e4f8ba6e5a32403ae",
@@ -13987,8 +13989,8 @@
       ],
       "license": "未标注",
       "model_id": "deepseek-ai/DeepSeek-V4-Flash-Base",
-      "downloads": 8360,
-      "likes": 388,
+      "downloads": 8271,
+      "likes": 390,
       "gated": false,
       "tags": [
         "safetensors",
@@ -13997,7 +13999,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-1b257354b88be0768ec9",
@@ -14015,7 +14017,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-592e91e4c864c5cad98e",
@@ -14034,7 +14036,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "openai/privacy-filter",
-      "downloads": 148745,
+      "downloads": 145879,
       "likes": 1859,
       "gated": false,
       "tags": [
@@ -14050,7 +14052,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-20e34cbfb714919ccbb0",
@@ -14068,7 +14070,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-c9ba203858442ed83b23",
@@ -14086,7 +14088,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b1564785bbe560bc5fd3",
@@ -14106,7 +14108,7 @@
       ],
       "license": "other",
       "model_id": "moonshotai/Kimi-K2.6",
-      "downloads": 125597,
+      "downloads": 122235,
       "likes": 1632,
       "gated": false,
       "tags": [
@@ -14124,7 +14126,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-7ccaf115118f727218a8",
@@ -14142,7 +14144,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0b28ec353628cc2443cd",
@@ -14176,7 +14178,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-9b997e7faee2e478febd",
@@ -14196,7 +14198,7 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-M2.7",
-      "downloads": 97240,
+      "downloads": 91576,
       "likes": 1251,
       "gated": false,
       "tags": [
@@ -14214,7 +14216,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-95384e9055c3b715bb5c",
@@ -14232,7 +14234,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a79868508ad790e1bbd5",
@@ -14251,7 +14253,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-small-decoder",
-      "downloads": 208800,
+      "downloads": 212936,
       "likes": 194,
       "gated": false,
       "tags": [
@@ -14268,7 +14270,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0670781a6cf344bd9e23",
@@ -14288,7 +14290,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.1-FP8",
-      "downloads": 18682,
+      "downloads": 18240,
       "likes": 121,
       "gated": false,
       "tags": [
@@ -14308,7 +14310,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5c155b85c12729158100",
@@ -14328,7 +14330,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5.1",
-      "downloads": 80197,
+      "downloads": 81172,
       "likes": 1851,
       "gated": false,
       "tags": [
@@ -14346,7 +14348,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-1e12894eb9115449be3e",
@@ -14366,7 +14368,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "HuggingFaceTB/SmolLM3-3B-GSM8K-SFT",
-      "downloads": 1976,
+      "downloads": 1957,
       "likes": 2,
       "gated": false,
       "tags": [
@@ -14389,7 +14391,7 @@
         "deploy:azure"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e48968ad1e2803a72dd7",
@@ -14407,7 +14409,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-22c2ff8bad8cfd85b49c",
@@ -14425,7 +14427,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-fa7cd929ba700e25f011",
@@ -14444,8 +14446,8 @@
       ],
       "license": "other",
       "model_id": "mistralai/Mistral-Medium-3.5-128B",
-      "downloads": 17729,
-      "likes": 489,
+      "downloads": 17741,
+      "likes": 490,
       "gated": false,
       "tags": [
         "safetensors",
@@ -14480,7 +14482,7 @@
         "fp8"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-771bd525f121f624fa1a",
@@ -14498,7 +14500,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-263c2043f1c3113e3ab2",
@@ -14516,7 +14518,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-41a46dd9a7eae828eaa2",
@@ -14536,7 +14538,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "HuggingFaceTB/qwen3-1.7b-gsm8k-sft",
-      "downloads": 2762,
+      "downloads": 3262,
       "likes": 3,
       "gated": false,
       "tags": [
@@ -14562,7 +14564,7 @@
         "deploy:azure"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-85771c0fe867964da36e",
@@ -14580,7 +14582,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8afdb503cc5635992639",
@@ -14598,7 +14600,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-8a8601b30dd910cc816f",
@@ -14616,7 +14618,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-86fcbee4d528df3ce5b4",
@@ -14643,7 +14645,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b64c2273867bf347c7f7",
@@ -14662,7 +14664,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/RoboBrain-Dex",
-      "downloads": 1967,
+      "downloads": 1942,
       "likes": 6,
       "gated": false,
       "tags": [
@@ -14672,7 +14674,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-aef92669f3475a2cf9ab",
@@ -14691,7 +14693,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Leanstral-2603",
-      "downloads": 211,
+      "downloads": 213,
       "likes": 172,
       "gated": false,
       "tags": [
@@ -14700,7 +14702,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-01572b4c34e91a630132",
@@ -14718,7 +14720,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-0ed7a8a167fee1d4ad4d",
@@ -14736,7 +14738,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cbb82b8f1dbc1dba8a50",
@@ -14755,7 +14757,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-9b-kv-fp8",
-      "downloads": 39518,
+      "downloads": 41030,
       "likes": 106,
       "gated": false,
       "tags": [
@@ -14770,7 +14772,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-e0d13383f61099e5f7e1",
@@ -14789,7 +14791,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-9b-kv",
-      "downloads": 3521,
+      "downloads": 3507,
       "likes": 244,
       "gated": true,
       "tags": [
@@ -14806,7 +14808,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-5becf449a527f5c9c85c",
@@ -14824,7 +14826,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-f59abf9daf09ece401fd",
@@ -14842,7 +14844,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-eea6230f612ad1136377",
@@ -14860,7 +14862,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-287a6bf6715408113f4b",
@@ -14878,7 +14880,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ba0e40128dd7dd150df2",
@@ -14896,7 +14898,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5b0f7d2e4361138d78c8",
@@ -14915,7 +14917,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Mistral-Small-4-119B-2603-eagle",
-      "downloads": 556,
+      "downloads": 554,
       "likes": 72,
       "gated": false,
       "tags": [
@@ -14950,7 +14952,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-2354f4adeedd249abc7c",
@@ -14987,7 +14989,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Mistral-Small-4-119B-2603-NVFP4",
-      "downloads": 2869,
+      "downloads": 2879,
       "likes": 158,
       "gated": false,
       "tags": [
@@ -15023,7 +15025,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b4a245738a8f15bbdeba",
@@ -15041,7 +15043,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-46b3e364b73731677062",
@@ -15059,7 +15061,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2e6c1604f2e6fc495942",
@@ -15078,7 +15080,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/RoboBrain2.5-4B",
-      "downloads": 909,
+      "downloads": 902,
       "likes": 16,
       "gated": false,
       "tags": [
@@ -15091,7 +15093,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-4b51d8cada0e95386b12",
@@ -15109,7 +15111,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-50053e8f8599d9ab1b1c",
@@ -15142,7 +15144,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-8a405da361c4c94acd34",
@@ -15174,7 +15176,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-692d81cee37e36172c24",
@@ -15206,7 +15208,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ff50c369e6b5634f1c87",
@@ -15260,7 +15262,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-338aaf898d6c024266e3",
@@ -15278,7 +15280,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-169a90f743eee3085ed5",
@@ -15314,7 +15316,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c59556df4dfecac499cc",
@@ -15334,7 +15336,7 @@
       ],
       "license": "other",
       "model_id": "MiniMaxAI/MiniMax-M2.5",
-      "downloads": 118439,
+      "downloads": 116878,
       "likes": 1396,
       "gated": false,
       "tags": [
@@ -15353,7 +15355,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-f6b93302265de7767e51",
@@ -15371,7 +15373,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-22eda346a13f0b8a88f3",
@@ -15391,7 +15393,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5",
-      "downloads": 111859,
+      "downloads": 109750,
       "likes": 2018,
       "gated": false,
       "tags": [
@@ -15409,7 +15411,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-a664c67120149d476ea0",
@@ -15429,7 +15431,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-5-FP8",
-      "downloads": 27286,
+      "downloads": 26747,
       "likes": 180,
       "gated": false,
       "tags": [
@@ -15448,7 +15450,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-319e2392be50284291b0",
@@ -15484,7 +15486,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-dd64fe3084a4f825eb0e",
@@ -15502,7 +15504,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-9aba7995b6a5f362ca76",
@@ -15520,7 +15522,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-e205ffac9d9f156d0028",
@@ -15538,7 +15540,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-96d26eaa8234f2f96858",
@@ -15556,7 +15558,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-15823ae5556ea01d28f4",
@@ -15574,7 +15576,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-34e528803261da7000df",
@@ -15594,8 +15596,8 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-OCR",
-      "downloads": 2183170,
-      "likes": 2252,
+      "downloads": 2107389,
+      "likes": 2254,
       "gated": false,
       "tags": [
         "transformers",
@@ -15621,7 +15623,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-54ada6137f6932008291",
@@ -15639,7 +15641,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5866a988c63e1131c22f",
@@ -15658,8 +15660,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "deepseek-ai/DeepSeek-OCR-2",
-      "downloads": 105521,
-      "likes": 1146,
+      "downloads": 104675,
+      "likes": 1149,
       "gated": false,
       "tags": [
         "transformers",
@@ -15679,7 +15681,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-99c187e5889409b91b59",
@@ -15698,8 +15700,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Mistral-Small-4-119B-2603",
-      "downloads": 45971,
-      "likes": 497,
+      "downloads": 45986,
+      "likes": 499,
       "gated": false,
       "tags": [
         "safetensors",
@@ -15734,7 +15736,7 @@
         "fp8"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-ae10eb4597fe2dea3b83",
@@ -15752,7 +15754,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3cfde46429d5cbfeda4b",
@@ -15770,7 +15772,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4161ddfc8ff53ac773d2",
@@ -15789,8 +15791,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-      "downloads": 1437595,
-      "likes": 1049,
+      "downloads": 1444327,
+      "likes": 1051,
       "gated": false,
       "tags": [
         "vllm",
@@ -15820,7 +15822,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-7039c88efbfe0258aeb5",
@@ -15840,8 +15842,8 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-4.7-Flash",
-      "downloads": 639737,
-      "likes": 1868,
+      "downloads": 624952,
+      "likes": 1867,
       "gated": false,
       "tags": [
         "transformers",
@@ -15859,7 +15861,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-feff5c589b8ce53b1458",
@@ -15877,7 +15879,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-536fc67d7afeef78e51d",
@@ -15896,7 +15898,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-4b-nvfp4",
-      "downloads": 16997,
+      "downloads": 17236,
       "likes": 49,
       "gated": false,
       "tags": [
@@ -15910,7 +15912,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-0f55d75e66cb2876bfbf",
@@ -15929,7 +15931,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-base-4b-nvfp4",
-      "downloads": 1053,
+      "downloads": 1002,
       "likes": 22,
       "gated": false,
       "tags": [
@@ -15943,7 +15945,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b795c0dd183e1ab1493c",
@@ -15962,7 +15964,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-9b-nvfp4",
-      "downloads": 2885,
+      "downloads": 2868,
       "likes": 102,
       "gated": true,
       "tags": [
@@ -15977,7 +15979,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b12fb2e64a24525a96a7",
@@ -15996,8 +15998,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-4b-fp8",
-      "downloads": 805867,
-      "likes": 115,
+      "downloads": 807113,
+      "likes": 117,
       "gated": false,
       "tags": [
         "diffusion-single-file",
@@ -16010,7 +16012,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-5fb2b242ea9908c43b31",
@@ -16029,8 +16031,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-9b-fp8",
-      "downloads": 76162,
-      "likes": 1224,
+      "downloads": 75435,
+      "likes": 1225,
       "gated": true,
       "tags": [
         "diffusers",
@@ -16044,7 +16046,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-cc3110daef704a083ae3",
@@ -16063,8 +16065,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-base-9b-fp8",
-      "downloads": 46899,
-      "likes": 2127,
+      "downloads": 47731,
+      "likes": 2142,
       "gated": true,
       "tags": [
         "diffusers",
@@ -16078,7 +16080,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4337e17885e9257547f6",
@@ -16097,7 +16099,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-base-9b-nvfp4",
-      "downloads": 283,
+      "downloads": 281,
       "likes": 31,
       "gated": true,
       "tags": [
@@ -16112,7 +16114,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-6e83130dcc0d1d60cd3b",
@@ -16131,7 +16133,7 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-base-4b-fp8",
-      "downloads": 155923,
+      "downloads": 158315,
       "likes": 59,
       "gated": false,
       "tags": [
@@ -16145,7 +16147,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-01f30fd1ba60d71269c0",
@@ -16163,7 +16165,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-b291f7d18d82aa558aa5",
@@ -16181,7 +16183,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-de63e2d3f0ade1b53d66",
@@ -16200,8 +16202,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-4B",
-      "downloads": 518352,
-      "likes": 1203,
+      "downloads": 523607,
+      "likes": 1207,
       "gated": false,
       "tags": [
         "diffusers",
@@ -16218,7 +16220,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4900ea75a961053d6ae5",
@@ -16237,8 +16239,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "black-forest-labs/FLUX.2-klein-base-4B",
-      "downloads": 621495,
-      "likes": 213,
+      "downloads": 629160,
+      "likes": 214,
       "gated": false,
       "tags": [
         "diffusers",
@@ -16255,7 +16257,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-3a607dee7157cc845b2b",
@@ -16274,8 +16276,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-base-9B",
-      "downloads": 39725,
-      "likes": 503,
+      "downloads": 39476,
+      "likes": 508,
       "gated": true,
       "tags": [
         "diffusers",
@@ -16291,7 +16293,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-b7e41681dae6bd55d670",
@@ -16310,8 +16312,8 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-klein-9B",
-      "downloads": 80037,
-      "likes": 2013,
+      "downloads": 80271,
+      "likes": 2020,
       "gated": true,
       "tags": [
         "diffusers",
@@ -16327,7 +16329,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-3236cdf87a2645b025d1",
@@ -16377,7 +16379,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4f93ff4ce98d4211708e",
@@ -16396,8 +16398,8 @@
       ],
       "license": "apache-2.0",
       "model_id": "BAAI/RoboBrain2.5-8B-NV",
-      "downloads": 298,
-      "likes": 21,
+      "downloads": 293,
+      "likes": 22,
       "gated": true,
       "tags": [
         "safetensors",
@@ -16409,7 +16411,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-27d219dd79b5e1d1b433",
@@ -16427,7 +16429,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-929ce98fba5d95b4a2c8",
@@ -16446,8 +16448,8 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-Image",
-      "downloads": 27652,
-      "likes": 1103,
+      "downloads": 27462,
+      "likes": 1104,
       "gated": false,
       "tags": [
         "diffusers",
@@ -16462,7 +16464,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "news-7339e10bcdac8587fe3c",
@@ -16480,7 +16482,7 @@
         "官方动态"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-d059ade8a37b01177912",
@@ -16499,7 +16501,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.1-Kontext-dev-NVFP4",
-      "downloads": 79,
+      "downloads": 76,
       "likes": 13,
       "gated": true,
       "tags": [
@@ -16514,7 +16516,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-889ecf779b5163b9e1f4",
@@ -16544,7 +16546,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-c76ec801c57cf2a72eb1",
@@ -16574,7 +16576,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-4c4a763c3323abdd9c0c",
@@ -16594,8 +16596,8 @@
       ],
       "license": "other",
       "model_id": "moonshotai/Kimi-K2.5",
-      "downloads": 241037,
-      "likes": 2580,
+      "downloads": 234380,
+      "likes": 2581,
       "gated": false,
       "tags": [
         "transformers",
@@ -16613,7 +16615,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-2e78896c9eeea2b63e12",
@@ -16632,7 +16634,7 @@
       ],
       "license": "other",
       "model_id": "black-forest-labs/FLUX.2-dev-NVFP4",
-      "downloads": 37599,
+      "downloads": 36677,
       "likes": 111,
       "gated": false,
       "tags": [
@@ -16647,7 +16649,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-ec4296660093ce1757d5",
@@ -16667,7 +16669,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-4.7-FP8",
-      "downloads": 10714,
+      "downloads": 10507,
       "likes": 126,
       "gated": false,
       "tags": [
@@ -16687,7 +16689,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "model-091308d5798ed316db74",
@@ -16707,7 +16709,7 @@
       ],
       "license": "mit",
       "model_id": "zai-org/GLM-4.7",
-      "downloads": 34120,
+      "downloads": 33750,
       "likes": 1960,
       "gated": false,
       "tags": [
@@ -16726,47 +16728,7 @@
         "region:us"
       ],
       "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
-    },
-    {
-      "id": "model-93180858c55bc9d62ac4",
-      "kind": "model",
-      "title": "MiniMax-M2.1",
-      "provider": "MiniMax",
-      "source_id": "hf-MiniMaxAI",
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
-      "published_at": "2025-12-20T05:45:05Z",
-      "date_label": "仓库创建",
-      "task": "文本生成",
-      "summary": "生成文本、续写内容；具体对话与推理能力见模型卡。",
-      "summary_basis": "Hugging Face 任务标签的中文说明",
-      "features": [
-        "文本生成",
-        "对话"
-      ],
-      "license": "other",
-      "model_id": "MiniMaxAI/MiniMax-M2.1",
-      "downloads": 12466,
-      "likes": 1261,
-      "gated": false,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "minimax_m2",
-        "text-generation",
-        "conversational",
-        "custom_code",
-        "arxiv:2509.06501",
-        "license:other",
-        "eval-results",
-        "endpoints_compatible",
-        "fp8",
-        "deploy:sagemaker",
-        "deploy:azure",
-        "region:us"
-      ],
-      "first_seen_at": "2026-11-19T02:29:58Z",
-      "last_seen_at": "2026-12-20T05:05:49Z"
+      "last_seen_at": "2026-12-21T05:43:47Z"
     }
   ],
   "sources": [
@@ -16775,199 +16737,199 @@
       "name": "OpenAI",
       "kind": "model",
       "url": "https://huggingface.co/openai",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-google",
       "name": "Google",
       "kind": "model",
       "url": "https://huggingface.co/google",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-Qwen",
       "name": "通义千问",
       "kind": "model",
       "url": "https://huggingface.co/Qwen",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-deepseek-ai",
       "name": "DeepSeek",
       "kind": "model",
       "url": "https://huggingface.co/deepseek-ai",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-meta-llama",
       "name": "Meta",
       "kind": "model",
       "url": "https://huggingface.co/meta-llama",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-mistralai",
       "name": "Mistral",
       "kind": "model",
       "url": "https://huggingface.co/mistralai",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-microsoft",
       "name": "Microsoft",
       "kind": "model",
       "url": "https://huggingface.co/microsoft",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-nvidia",
       "name": "NVIDIA",
       "kind": "model",
       "url": "https://huggingface.co/nvidia",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-black-forest-labs",
       "name": "Black Forest Labs",
       "kind": "model",
       "url": "https://huggingface.co/black-forest-labs",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-stabilityai",
       "name": "Stability AI",
       "kind": "model",
       "url": "https://huggingface.co/stabilityai",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-moonshotai",
       "name": "月之暗面",
       "kind": "model",
       "url": "https://huggingface.co/moonshotai",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 20,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-MiniMaxAI",
       "name": "MiniMax",
       "kind": "model",
       "url": "https://huggingface.co/MiniMaxAI",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 24,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-zai-org",
       "name": "智谱",
       "kind": "model",
       "url": "https://huggingface.co/zai-org",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-BAAI",
       "name": "北京智源",
       "kind": "model",
       "url": "https://huggingface.co/BAAI",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-Tencent-Hunyuan",
       "name": "腾讯混元",
       "kind": "model",
       "url": "https://huggingface.co/Tencent-Hunyuan",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 25,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "hf-HuggingFaceTB",
       "name": "Hugging Face",
       "kind": "model",
       "url": "https://huggingface.co/HuggingFaceTB",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "openai-news",
       "name": "OpenAI",
       "kind": "announcement",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 309,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "deepmind-news",
       "name": "Google DeepMind",
       "kind": "announcement",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 46,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     },
     {
       "id": "anthropic-news",
       "name": "Anthropic",
       "kind": "announcement",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-20T05:05:49Z",
+      "checked_at": "2026-12-21T05:43:47Z",
       "status": "ok",
       "count": 4,
-      "last_success_at": "2026-12-20T05:05:49Z"
+      "last_success_at": "2026-12-21T05:43:47Z"
     }
   ],
   "today": {
-    "date": "2026-12-20",
-    "updated_at": "2026-12-20T05:05:49Z",
+    "date": "2026-12-21",
+    "updated_at": "2026-12-21T05:43:47Z",
     "bootstrap": false,
     "new_ids": [],
     "imported_ids": [],
-    "total": 555,
+    "total": 554,
     "healthy_sources": 19,
     "source_count": 19
   },
